@@ -1,0 +1,292 @@
+{
+    "answers": [
+        {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "D",
+            "correct_answer": null
+        },
+        {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AD",
+            "correct_answer": null
+        },
+        {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "BD",
+            "correct_answer": null
+        },
+        {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "ACD",
+            "correct_answer": null
+        },
+        {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "2520"
+        },
+        {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "5"
+        },
+        {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "206"
+        },
+        {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "3.9 TO 4.1"
+        },
+        {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "A or B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AB",
+            "correct_answer": null
+        },
+        {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "ABC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "1.70 to 1.75"
+        },
+        {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "0.32 to 0.34"
+        },
+        {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "0.63 to 0.70"
+        },
+        {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "0.50"
+        },
+        {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "D",
+            "correct_answer": null
+        },
+        {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "ABD",
+            "correct_answer": null
+        },
+        {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "BC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "ABC",
+            "correct_answer": null
+        },
+        {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "9.80"
+        },
+        {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "8"
+        },
+        {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "4"
+        },
+        {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "6"
+        },
+        {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        }
+    ]
+}

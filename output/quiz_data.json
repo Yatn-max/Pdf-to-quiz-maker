@@ -1,0 +1,1334 @@
+[
+    {
+        "question_number": 1,
+        "question_text": "Consider the function $f: (0, \\infty) \\rightarrow (-\\infty, \\infty)$ given by\n\n$$f(x) = \\sqrt{x} \\log_e(x) - x + 1 .$$\n\nThen which one of the following statements is TRUE ?",
+        "options": {
+            "A": "The derivative of the function $f$ is decreasing in the interval $(0, 1)$",
+            "B": "The function $f$ has a local maximum at some point $a \\in (0, \\infty)$",
+            "C": "The function $f$ has a local minimum at some point $b \\in (0, \\infty)$",
+            "D": "The function $f$ has NEITHER a point of local maximum NOR a point of local minimum in the interval $(0, \\infty)$"
+        },
+        "page_number": 1,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 300,
+            "x_max": 916,
+            "y_max": 518
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 2,
+        "question_text": "Let $P$ be the point on the parabola $y = x^2$ such that the slope of the tangent to the parabola at the point $P$ is $4$ . Let $Q$ be the point in the first quadrant lying on the circle $x^2 + y^2 = 2$ such that the slope of the tangent to the circle at the point $Q$ is $-1$ . Let $R$ be the point in the first quadrant lying on the ellipse $x^2 + 4y^2 = 8$ such that the slope of the tangent to the ellipse at the point $R$ is $-\\frac{1}{2}$ . Then the radius of the circle passing through the points $P, Q$ and $R$ is",
+        "options": {
+            "A": "$\\sqrt{10}$",
+            "B": "$\\sqrt{5}$",
+            "C": "$\\sqrt{\\frac{5}{2}}$",
+            "D": "$2\\sqrt{5}$"
+        },
+        "page_number": 1,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 579,
+            "x_max": 916,
+            "y_max": 755
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 3,
+        "question_text": "Which one of the following matrices can be obtained by performing elementary row transformations on the $3 \\times 3$ identity matrix ?",
+        "options": {
+            "A": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{bmatrix}$",
+            "B": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 4 \\\\ 1 & 2 & 1 \\end{bmatrix}$",
+            "C": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 4 \\\\ 2 & 5 & 8 \\end{bmatrix}$",
+            "D": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ -1 & 1 & 2 \\\\ 0 & 2 & 3 \\end{bmatrix}$"
+        },
+        "page_number": 2,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 231
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 4,
+        "question_text": "Considering only the principal values of the inverse trigonometric functions, the value of\n\n$$\\cot^{-1}(\\cot(-11)) + 10 \\sin\\left(2 \\cos^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)\\right) + 10 \\sin(2 \\tan^{-1}(2))$$\n\nis",
+        "options": {
+            "A": "$3\\pi + 7$",
+            "B": "$7$",
+            "C": "$4\\pi + 7$",
+            "D": "$3\\pi - 5$"
+        },
+        "page_number": 2,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 275,
+            "x_max": 916,
+            "y_max": 414
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 5,
+        "question_text": "Suppose that Box I contains 6 red balls and 9 green balls, and Box II contains 8 red balls and 12 green balls. All the balls of Box I and Box II are mixed together and a ball is chosen at random from them. Let $E_1$ be the event that the ball chosen belonged to Box I and let $E_2$ be the event that the ball chosen belonged to Box II. Let $F_1$ be the event that the ball chosen is red and let $F_2$ be the event that the ball chosen is green.\n\nThen which of the following statements is (are) TRUE ?",
+        "options": {
+            "A": "The events $E_1$ and $F_1$ are independent",
+            "B": "The events $E_2$ and $F_2$ are dependent",
+            "C": "The conditional probability $P(F_1 \\mid E_1)$ is equal to the conditional probability $P(F_1 \\mid E_2)$",
+            "D": "The conditional probability $P(F_1 \\mid E_1)$ is greater than the conditional probability $P(F_2 \\mid E_2)$"
+        },
+        "page_number": 3,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 558,
+            "x_max": 916,
+            "y_max": 792
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "ABD",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 6,
+        "question_text": "Let $P$ be the plane such that it contains the straight line $\\frac{x-1}{2} = \\frac{y-3}{3} = \\frac{z+2}{1}$ and is perpendicular to the plane $x + 2y + 3z = 4$ . Let $P_1$ be the plane which passes through the point $(4, 2, 2)$ and is parallel to $P$ .\n\nThen which of the following statements is (are) TRUE ?",
+        "options": {
+            "A": "The equation of the plane $P$ is $7x - 5y + z = -10$",
+            "B": "The distance between the planes $P$ and $P_1$ is $30$",
+            "C": "The distance of the plane $P$ from the origin is $2\\sqrt{3}$",
+            "D": "The acute angle between the plane $P$ and the plane $2x + 2y + z = 3$ is $\\cos^{-1}\\left(\\frac{1}{3\\sqrt{3}}\\right)$"
+        },
+        "page_number": 4,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 282
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 7,
+        "question_text": "Let $\\mathbb{R}$ denote the set of all real numbers. Let $f : \\mathbb{R} \\rightarrow \\mathbb{R}$ be an arbitrary function and let $g : \\mathbb{R} \\rightarrow \\mathbb{R}$ be the function defined by\n\n$$g(x) = xf(x) , \\text{ for all } x \\in \\mathbb{R} .$$\n\nThen which of the following statements is (are) TRUE ?",
+        "options": {
+            "A": "The function $g$ is always continuous at $x = 0$",
+            "B": "If $f$ is continuous at $x = 0$ , then $g$ is differentiable at $x = 0$",
+            "C": "If $g$ is differentiable at $x = 0$ , then $f$ is continuous at $x = 0$",
+            "D": "If $g$ is differentiable at $x = 0$ , then $\\lim_{x \\rightarrow 0} f(x)$ exists"
+        },
+        "page_number": 4,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 326,
+            "x_max": 916,
+            "y_max": 552
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "BC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 8,
+        "question_text": "Consider the matrix\n$$M = \\begin{bmatrix} 2 & -1 \\\\ 1 & 0 \\end{bmatrix} .$$\nLet $p , q , r , s , a , b , c$ and $d$ be integers such that\n$$M^{26} = \\begin{bmatrix} p & q \\\\ r & s \\end{bmatrix} \\quad \\text{and} \\quad \\sum_{k=1}^{26} M^k = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} .$$\nThen which of the following statements is (are) TRUE ?",
+        "options": {
+            "A": "There exists a $2 \\times 2$ invertible matrix $N$ with real entries such that\n$$MN = N \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$$",
+            "B": "The value of $a$ is $378$",
+            "C": "For any two given integers $m$ and $n$, there exist unique integers $x$ and $y$ such that\n$$px + qy = m \\quad \\text{and} \\quad rx + sy = n$$",
+            "D": "For each positive real number $t$, the system of linear equations\n$$(a + t)x + by = 1$$\n$$cx + (d + t)y = -1$$\nhas a unique solution"
+        },
+        "page_number": 5,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 539
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "ABC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 9,
+        "question_text": "Let $S = \\{1, 2, 3, \\dots, 10\\}$ . Consider the set\n\n$$X = \\{R : R \\text{ is an equivalence relation on the set } S \\text{ such that } R \\text{ has exactly } 42 \\text{ elements}\\} .$$\n\nThen the number of elements in $X$ is _____________.",
+        "options": {},
+        "page_number": 6,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 326,
+            "x_max": 916,
+            "y_max": 435
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "9.80"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 10,
+        "question_text": "Consider the function $f : \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right) \\rightarrow (-\\infty, \\infty)$ defined by\n\n$$f(x) = (|x| + |x - 1|) \\sin x + [x \\sin x] ,$$\n\nwhere $[x \\sin x]$ is the greatest integer less than or equal to $x \\sin x$ .\n\nLet $\\alpha$ be the total number of points in the interval $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ at which $f$ is NOT continuous, and let $\\beta$ be the total number of points in the interval $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ at which $f$ is NOT differentiable.\n\nThen the value of $\\alpha + \\beta$ is ___________.",
+        "options": {},
+        "page_number": 6,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 459,
+            "x_max": 916,
+            "y_max": 681
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "8"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 11,
+        "question_text": "The number of ways to distribute 10 identical red pens and 14 identical blue pens among four persons such that each person gets 6 pens, is _____________.",
+        "options": {},
+        "page_number": 6,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 706,
+            "x_max": 916,
+            "y_max": 775
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "4"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 12,
+        "question_text": "Let\n$$\\alpha = \\left(1 - 2 \\cos\\left(\\frac{\\pi}{11}\\right)\\right) \\left(1 - 2 \\cos\\left(\\frac{3\\pi}{11}\\right)\\right) \\left(1 - 2 \\cos\\left(\\frac{9\\pi}{11}\\right)\\right) \\left(1 - 2 \\cos\\left(\\frac{27\\pi}{11}\\right)\\right) \\left(1 - 2 \\cos\\left(\\frac{81\\pi}{11}\\right)\\right) .$$\nThen the value of $5 - \\alpha^2$ is _____________.",
+        "options": {},
+        "page_number": 6,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 797,
+            "x_max": 916,
+            "y_max": 903
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "6"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 13,
+        "question_text": "Match each entry in List-I to the correct entry in List-II and choose the correct option.\n\nList-I\n(P) If $\\alpha$ and $\\beta$ are the distinct roots of the equation $x^2 + x + 1 = 0$, then the quadratic equation with roots $\\frac{1}{(\\alpha+1)^{2026}}$ and $\\frac{1}{(\\beta+1)^{2026}}$ is\n(Q) If $\\alpha$ and $\\beta$ are the distinct roots of the equation $x^2 + x + 1 = 0$, then the quadratic equation with roots $\\frac{1}{(\\alpha+1)^{2027}}$ and $\\frac{1}{(\\beta+1)^{2027}}$ is\n(R) If $\\gamma$ and $\\delta$ are the distinct roots of the equation $x^2 - x + 1 = 0$, then the value of $\\frac{1}{(\\gamma-1)^{2026}} + \\frac{1}{(\\delta-1)^{2026}}$ is\n(S) If $p$ and $r$ are the distinct roots of the equation $x^2 + x - 1 = 0$, then the value of $\\frac{1}{(p+1)^3} + \\frac{1}{(r+1)^3}$ is\n\nList-II\n(1) $x^2 + x + 1 = 0$\n(2) $x^2 - x + 1 = 0$\n(3) $x^2 + x - 1 = 0$\n(4) $-1$\n(5) $-4$",
+        "options": {
+            "A": "(P) \\rightarrow (1), (Q) \\rightarrow (2), (R) \\rightarrow (5), (S) \\rightarrow (4)",
+            "B": "(P) \\rightarrow (3), (Q) \\rightarrow (1), (R) \\rightarrow (4), (S) \\rightarrow (5)",
+            "C": "(P) \\rightarrow (1), (Q) \\rightarrow (2), (R) \\rightarrow (4), (S) \\rightarrow (5)",
+            "D": "(P) \\rightarrow (2), (Q) \\rightarrow (3), (R) \\rightarrow (5), (S) \\rightarrow (4)"
+        },
+        "page_number": 7,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 360,
+            "x_max": 916,
+            "y_max": 928
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 14,
+        "question_text": "Match each entry in List-I to the correct entry in List-II and choose the correct option.\n\nList-I\n(P) The number of elements in the set $\\{x \\in [-\\pi, \\pi] : \\sin^6 x + \\cos^4 x = 1\\}$\n(Q) The number of elements in the set $\\{x \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}] : \\sin^2 x + \\cos^6 x = 1\\}$\n(R) The number of elements in the set $\\{x \\in [-\\pi, \\pi] : \\cos^2\\left(\\frac{x}{2}\\right) - \\sin^2 x = \\frac{1}{2}\\}$\n(S) The number of elements in the set $\\{x \\in [-2\\pi, 2\\pi] : 6 \\sin^2\\left(\\frac{x}{2}\\right) - \\cos 3x = 3\\}$\n\nList-II\n(1) is 1\n(2) is 2\n(3) is 3\n(4) is 4\n(5) is 5",
+        "options": {
+            "A": "(P) \\rightarrow (2), (Q) \\rightarrow (5), (R) \\rightarrow (3), (S) \\rightarrow (4)",
+            "B": "(P) \\rightarrow (5), (Q) \\rightarrow (3), (R) \\rightarrow (2), (S) \\rightarrow (4)",
+            "C": "(P) \\rightarrow (5), (Q) \\rightarrow (4), (R) \\rightarrow (1), (S) \\rightarrow (3)",
+            "D": "(P) \\rightarrow (4), (Q) \\rightarrow (3), (R) \\rightarrow (2), (S) \\rightarrow (5)"
+        },
+        "page_number": 8,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 83,
+            "x_max": 916,
+            "y_max": 631
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 15,
+        "question_text": "For real numbers $\\alpha, \\beta, \\gamma, \\delta$ and $\\mu$ , consider the matrix\n$$M = \\begin{bmatrix} \\alpha & \\frac{1}{\\sqrt{2}} & -\\frac{1}{\\sqrt{2}} \\\\ \\frac{1}{\\sqrt{3}} & \\beta & \\frac{1}{\\sqrt{3}} \\\\ \\gamma & \\delta & \\mu \\end{bmatrix} .$$\nSuppose that $MM^T = I$ , where $M^T$ is the transpose of the matrix $M$, and $I$ is the $3 \\times 3$ identity matrix. Let\n$$\\vec{u} = \\alpha \\hat{i} + \\frac{1}{\\sqrt{3}} \\hat{j} + \\gamma \\hat{k}, \\quad \\vec{v} = \\frac{1}{\\sqrt{2}} \\hat{i} + \\beta \\hat{j} + \\delta \\hat{k} \\quad \\text{and} \\quad \\vec{w} = -\\frac{1}{\\sqrt{2}} \\hat{i} + \\frac{1}{\\sqrt{3}} \\hat{j} + \\mu \\hat{k} .$$\nMatch each entry in List-I to the correct entry in List-II and choose the correct option.\n\nList-I\n(P) The value of $\\gamma^2 + \\delta^2$ is\n(Q) If $x\\vec{u} + y\\vec{v} + z\\vec{w} = \\hat{j}$ for some real numbers $x, y$ and $z$, then the value of $x$ is\n(R) The value of $|\\vec{u} \\cdot (\\vec{v} \\times \\vec{w})|$ is\n(S) The value of $|\\vec{u} \\times (\\vec{v} \\times \\vec{w})|$ is\n\nList-II\n(1) 0\n(2) 1\n(3) $\\frac{1}{\\sqrt{2}}$\n(4) $\\frac{1}{\\sqrt{3}}$\n(5) $\\frac{5}{6}$",
+        "options": {
+            "A": "(P) \\rightarrow (5), (Q) \\rightarrow (4), (R) \\rightarrow (2), (S) \\rightarrow (1)",
+            "B": "(P) \\rightarrow (4), (Q) \\rightarrow (5), (R) \\rightarrow (1), (S) \\rightarrow (2)",
+            "C": "(P) \\rightarrow (5), (Q) \\rightarrow (3), (R) \\rightarrow (2), (S) \\rightarrow (1)",
+            "D": "(P) \\rightarrow (5), (Q) \\rightarrow (4), (R) \\rightarrow (1), (S) \\rightarrow (2)"
+        },
+        "page_number": 9,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 706
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 16,
+        "question_text": "Match each entry in List-I to the correct entry in List-II and choose the correct option.\n\nList-I\n(P) The circle with centre $(1, 2)$ and touching the straight line $3x + 4y = 1$, passes through\n(Q) The common tangent to the circle $x^2 + y^2 = 2$ and the parabola $y^2 = 8x$ with positive slope, passes through\n(R) Let $M$ be the end point of the latus rectum of the ellipse $3x^2 + 4y^2 = 48$ such that $M$ lies in the first quadrant. Then the normal to the ellipse drawn at $M$ passes through\n(S) Let $H$ be the hyperbola whose centre is at the origin, one of the foci is at $(5, 0)$, and one directrix is $5x + 16 = 0$ . Then $H$ passes through\n\nList-II\n(1) the point $(1, 1)$\n(2) the point $(7, 9)$\n(3) the point $(3, 2)$\n(4) the point $(2, 5)$\n(5) the point $(8, 3\\sqrt{3})$",
+        "options": {
+            "A": "(P) \\rightarrow (3), (Q) \\rightarrow (4), (R) \\rightarrow (1), (S) \\rightarrow (2)",
+            "B": "(P) \\rightarrow (3), (Q) \\rightarrow (2), (R) \\rightarrow (1), (S) \\rightarrow (5)",
+            "C": "(P) \\rightarrow (3), (Q) \\rightarrow (2), (R) \\rightarrow (4), (S) \\rightarrow (5)",
+            "D": "(P) \\rightarrow (4), (Q) \\rightarrow (1), (R) \\rightarrow (2), (S) \\rightarrow (3)"
+        },
+        "page_number": 10,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 597
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 1,
+        "question_text": "Consider a large disk of radius $R$ and two smaller disks, each of radius $r = R/50$, lying on its circumference, as shown in the figure. The smaller disks are initially in contact with each other, with an angular separation $\\Delta\\theta$ between their centers. They are made to roll without slipping in opposite directions, with constant angular velocities $\\omega$ and $2\\omega$ while the large disk is held stationary. The time $\\tau$ at which the smaller disks are again in contact is:\n[Use $\\sin(\\Delta\\theta) = \\Delta\\theta$ and ignore gravity.]",
+        "options": {
+            "A": "$\\tau = 51 \\times \\left(2\\pi - \\frac{4}{51}\\right) / \\omega$",
+            "B": "$\\tau = 51 \\times \\left(2\\pi - \\frac{2}{51}\\right) / 3\\omega$",
+            "C": "$\\tau = 51 \\times \\left(2\\pi - \\frac{4}{51}\\right) / 3\\omega$",
+            "D": "$\\tau = 51 \\times \\left(2\\pi - \\frac{2}{51}\\right) / \\omega$"
+        },
+        "page_number": 11,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 298,
+            "x_max": 916,
+            "y_max": 650
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": "images/1.png"
+    },
+    {
+        "question_number": 2,
+        "question_text": "Consider a circuit consisting of a capacitor of capacitance $C$ and a coil with $N$ turns per unit length, cross sectional area $S$ and length $d$, where $d^2 \\gg S$. There is another coil of length $d/2$, cross sectional area $S/2$ and $2N$ turns per unit length completely inside the larger coil, as shown in the figure. The ends of this smaller coil are connected with each other by an insulated conducting wire. The self-inductance of the larger coil is $L$. Neglecting edge effects and all the Ohmic resistances, the resonant frequency of the circuit is:",
+        "options": {
+            "A": "$\\frac{4}{\\sqrt{15LC}}$",
+            "B": "$\\frac{6}{\\sqrt{5LC}}$",
+            "C": "$\\frac{2}{\\sqrt{3LC}}$",
+            "D": "$\\sqrt{\\frac{2}{3LC}}$"
+        },
+        "page_number": 12,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 88,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 405
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/2.png"
+    },
+    {
+        "question_number": 3,
+        "question_text": "A solid cylinder of radius $R$ rolls without slipping with a center of mass speed $v_0 = \\sqrt{\\frac{gR}{3}}$ on a horizontal surface with a vertical edge, as shown in the figure. Here, $g$ is the acceleration due to the gravity. At the moment when the cylinder loses contact with the surface due to rotation around the corner, the speed of its center of mass is:",
+        "options": {
+            "A": "$0$",
+            "B": "$\\sqrt{\\frac{5gR}{7}}$",
+            "C": "$\\sqrt{\\frac{gR}{15}}$",
+            "D": "$\\sqrt{\\frac{3gR}{7}}$"
+        },
+        "page_number": 12,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 468,
+            "x_max": 916,
+            "y_max": 729
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": "images/3.png"
+    },
+    {
+        "question_number": 4,
+        "question_text": "A double convex lens made of glass of refractive index 1.5 and radii of curvature of the curved surfaces 20 cm each is immersed in a liquid of refractive index $n_L$ . The correct plot showing the variation of the power, in the units of diopter ($D$), as a function of $n_L$ is:",
+        "options": {
+            "A": "",
+            "B": "",
+            "C": "",
+            "D": ""
+        },
+        "page_number": 13,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 88,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 418
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/4.png"
+    },
+    {
+        "question_number": 5,
+        "question_text": "Consider a hydrogen atom with $v_k, r_k,$ and $K_k$ denoting the velocity, orbital radius and kinetic energy of the electron in the $k^{\\text{th}}$ orbit, respectively. The electron undergoes a transition from the $n^{\\text{th}}$ orbit, emitting radiation corresponding to the Lyman series. Considering $h$ to be the Planck’s constant and $\\epsilon_0$ the permittivity of the free space, the correct statement(s) is/are:",
+        "options": {
+            "A": "Magnitude of change in kinetic energy of electron can be expressed as $\\frac{h}{4\\pi} \\left| \\frac{nv_n}{r_n} - \\frac{v_1}{r_1} \\right|$.",
+            "B": "Magnitude of change in de Broglie wavelength of the electron can be expressed as $\\frac{e^2}{4\\epsilon_0} \\left| \\frac{1}{K_n} - \\frac{1}{K_1} \\right|$.",
+            "C": "Frequency of the radiation emitted can be expressed as $\\frac{e^2}{8\\pi\\epsilon_0 h} \\left( \\frac{1}{r_1} - \\frac{1}{r_n} \\right)$.",
+            "D": "Magnitude of change in total energy of the electron can be expressed as $\\frac{h}{2\\pi} \\left| \\frac{v_1}{r_1} - \\frac{nv_n}{r_n} \\right|$."
+        },
+        "page_number": 14,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 529,
+            "x_max": 916,
+            "y_max": 751
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "ABD",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 6,
+        "question_text": "A particle is thrown with a speed $v$ from a point $O$ at an angle $\\theta$ with the horizontal plane such that it passes through the point $P$ at a height of 1 m and horizontal distance of 5 m from $O$, as shown in the figure. If acceleration due to gravity is $g \\text{ ms}^{-2}$, then the correct statement(s) is/are:",
+        "options": {
+            "A": "If $\\theta = 45^\\circ$ , then $v = \\frac{5\\sqrt{g}}{2} \\text{ ms}^{-1}$.",
+            "B": "If $\\theta = 45^\\circ$ , the particle reaches its maximum height before it reaches $P$.",
+            "C": "If $\\theta = 30^\\circ$ , the particle reaches its maximum height after reaching $P$.",
+            "D": "If $\\theta = \\tan^{-1}\\left(\\frac{1}{5}\\right)$ , then $v = 125\\sqrt{g} \\text{ ms}^{-1}$."
+        },
+        "page_number": 15,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 88,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 357
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        "image_path": "images/6.png"
+    },
+    {
+        "question_number": 7,
+        "question_text": "A quasi-static cycle of a monoatomic ideal gas contains an isothermal process ($ab$), followed by an isochoric process ($bc$) and an adiabatic process ($ca$) as shown in the figure. The volumes of the gas are $V_1$ and $V_2$ at $a$ and $b$, respectively. If the cycle has heat input $Q_{\\text{in}}$ and output $Q_{\\text{out}}$, then the efficiency of the cycle is defined as $\\eta = \\frac{Q_{\\text{in}} - Q_{\\text{out}}}{Q_{\\text{in}}}$. The correct statement(s) is/are:\n[Given: $\\ln 2 \\approx 0.7$]",
+        "options": {
+            "A": "If $V_2/V_1 = 8$, the heat released in the process $bc$ is smaller than the heat absorbed in the process $ab$.",
+            "B": "For a given value of $V_2/V_1$, $\\eta$ does not depend on the temperature of the isothermal process.",
+            "C": "If $V_2/V_1 = 8$, then the temperature of the gas at $a$ is 4 times the temperature of the gas at $c$.",
+            "D": "If $V_2/V_1 = 8$, then the pressure of the gas at $a$ is 4 times the pressure of the gas at $b$."
+        },
+        "page_number": 15,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 405,
+            "x_max": 916,
+            "y_max": 761
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "BC",
+            "correct_answer": null
+        },
+        "image_path": "images/7.png"
+    },
+    {
+        "question_number": 8,
+        "question_text": "The electric field associated with an electromagnetic wave travelling in vacuum is given by $E_0 \\sin(3y + 4z + \\omega t)\\hat{i}$, where $\\omega$ is the angular frequency. All quantities are in SI units. The correct statement(s) about this wave is/are:\n[Given: speed of light in vacuum $c = 3 \\times 10^8 \\text{ ms}^{-1}$.]",
+        "options": {
+            "A": "The wave is travelling in $-\\frac{1}{5}(3\\hat{j} + 4\\hat{k})$ direction.",
+            "B": "The magnitude of the wave vector is $0.5 \\text{ m}^{-1}$.",
+            "C": "The value of $\\omega$ is $1.5 \\times 10^9 \\text{ rad s}^{-1}$.",
+            "D": "The magnetic field associated with this wave is given by $\\frac{E_0}{c} \\sin(3y + 4z + \\omega t)(4\\hat{j} - 3\\hat{k})$."
+        },
+        "page_number": 16,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 88,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 259
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "ABC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 9,
+        "question_text": "A tank contains two immiscible liquids of densities $6\\rho$ and $2\\rho$. The higher density liquid is filled up to a height $L/2$ from the bottom. A thin rod of density $\\rho$ and length $L$ is fully immersed and hinged at the bottom so that it can oscillate freely, as shown in the figure. If the rod is slightly disturbed from its equilibrium, the time period of small oscillations is $\\frac{2\\pi}{n}\\sqrt{\\frac{L}{g}}$, where $g$ is the acceleration due to gravity. The value of $n$ is:",
+        "options": {},
+        "page_number": 17,
+        "question_type": "NUMERICAL",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 326,
+            "x_max": 916,
+            "y_max": 615
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "9.80"
+        },
+        "image_path": "images/9.png"
+    },
+    {
+        "question_number": 10,
+        "question_text": "As shown in the figure, five Carnot engines, each with efficiency $\\eta$ and same number of cycles per unit time, are operating between six heat reservoirs. The amount of heat released per cycle by one engine is completely absorbed by the next engine. Consider $Q_0$ to be the amount of heat absorbed per cycle by the first engine and $W$ as the amount of total work done by all the engines per cycle, then the net efficiency of the system is found to be $\\eta_{\\text{net}} = \\frac{W}{Q_0} = \\frac{211}{243}$. The value of $\\eta$ is:",
+        "options": {},
+        "page_number": 18,
+        "question_type": "NUMERICAL",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 88,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 379
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "8"
+        },
+        "image_path": "images/10.png"
+    },
+    {
+        "question_number": 11,
+        "question_text": "As shown in the figure, an insulated container is fitted with a thermally conducting but immovable partition ($P_1$) and a freely movable but thermally insulated piston ($P_2$). The partition $P_1$ with thermal conductivity $K$, cross sectional area $A$ and width $x$ divides the container into two sections, $S_1$ and $S_2$, each containing one mole of a monoatomic gas. The piston $P_2$ moves freely such that the gas in $S_2$ is always at the atmospheric pressure. Initially, the difference between the temperatures of $S_1$ and $S_2$ is $\\Delta T_0$. The time it takes for the temperature difference to become $\\frac{\\Delta T_0}{2}$ is $nxR/KA$, where $R$ is the universal gas constant. The value of $n$ is:\n[ Given: $\\ln 2 \\approx 0.7$ ]",
+        "options": {},
+        "page_number": 18,
+        "question_type": "NUMERICAL",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 435,
+            "x_max": 916,
+            "y_max": 699
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "4"
+        },
+        "image_path": "images/11.png"
+    },
+    {
+        "question_number": 12,
+        "question_text": "A hollow, right circular cone of base radius $R$ and height $h$, with its tip at the origin is rotating about the Z-axis with an angular velocity $\\omega$, as shown in the figure. The cone carries a total charge $Q$ uniformly distributed on its curved surface. The magnitude of magnetic field at a point $(0,0, z)$ , where $z \\gg R$ and $z \\gg h$, is $\\frac{n\\mu_0}{4\\pi} \\frac{QR^2\\omega}{z^3}$. The value of $n$ is:",
+        "options": {},
+        "page_number": 19,
+        "question_type": "NUMERICAL",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 353
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "6"
+        },
+        "image_path": "images/12.png"
+    },
+    {
+        "question_number": 13,
+        "question_text": "List-I shows four configurations made of straight and semi-circular narrow tubes containing air. A sound wave of wavelength $\\lambda = 0.29\\text{ m}$ enters these structures at the point $S$ and a sound detector is placed at $D$.\nBetween the points $S$ and $D$, the sound travels only through the tubes. List-II contains the possible smallest values of $l$ (refer to the figures) for which the detector $D$ records maximum amplitude. Ignore effects of sharp corners. [Given $\\cos(15^\\circ) = 0.97$]\nChoose the option that best describes the match between the entries in List-I to those in List-II.\n\nList-I\n(P)\n(Q)\n(R)\n(S)\n\nList-II\n(1) $1.32\\text{ m}$\n(2) $1.19\\text{ m}$\n(3) $0.51\\text{ m}$\n(4) $0.29\\text{ m}$\n(5) $0.13\\text{ m}$",
+        "options": {
+            "A": "P\\rightarrow 4, Q\\rightarrow 3, R\\rightarrow 5, S\\rightarrow 1",
+            "B": "P\\rightarrow 4, Q\\rightarrow 3, R\\rightarrow 1, S\\rightarrow 5",
+            "C": "P\\rightarrow 3, Q\\rightarrow 4, R\\rightarrow 1, S\\rightarrow 2",
+            "D": "P\\rightarrow 3, Q\\rightarrow 4, R\\rightarrow 5, S\\rightarrow 2"
+        },
+        "page_number": 21,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 733
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/13.png"
+    },
+    {
+        "question_number": 14,
+        "question_text": "In the List-I, four optical effects are mentioned. The physical phenomena of light which are essential to describe these optical effects are given in List-II. Choose the option which describes the correct match between the entries in List-I to those in List-II.\n\nList-I\n(P) Colorful sky in north polar region (Aurora Borealis)\n(Q) Partially polarized sun light\n(R) Rainbow\n(S) Dark and bright fringes\n\nList-II\n(1) Dispersion and reflection\n(2) Total internal reflection\n(3) Diffraction\n(4) Scattering of light by molecules in the atmosphere\n(5) Emission of radiation from oxygen and nitrogen atoms excited by charged particles",
+        "options": {
+            "A": "P\\rightarrow 5, Q\\rightarrow 4, R\\rightarrow 1, S\\rightarrow 3",
+            "B": "P\\rightarrow 4, Q\\rightarrow 2, R\\rightarrow 1, S\\rightarrow 3",
+            "C": "P\\rightarrow 4, Q\\rightarrow 1, R\\rightarrow 2, S\\rightarrow 3",
+            "D": "P\\rightarrow 5, Q\\rightarrow 4, R\\rightarrow 1, S\\rightarrow 2"
+        },
+        "page_number": 22,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 386
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 15,
+        "question_text": "List-I contains four conducting loops lying in the $XY$ plane, as shown in the figures. The loops are rotating about $Z$ axis passing through the point $O$ with time period $T$ in clockwise direction. The region $x > 0$ contains a uniform magnetic field $B$ in the $+z$ direction. List-II contains the qualitative variation of the induced current $i(t)$ for each of these loops. Choose the option which describes the correct match between the entries in List-I to those in List-II.",
+        "options": {
+            "A": "P \\rightarrow 5, Q \\rightarrow 4, R \\rightarrow 1, S \\rightarrow 3",
+            "B": "P \\rightarrow 3, Q \\rightarrow 2, R \\rightarrow 5, S \\rightarrow 4",
+            "C": "P \\rightarrow 3, Q \\rightarrow 2, R \\rightarrow 1, S \\rightarrow 4",
+            "D": "P \\rightarrow 5, Q \\rightarrow 1, R \\rightarrow 2, S \\rightarrow 3"
+        },
+        "page_number": 23,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 924
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/15.png"
+    },
+    {
+        "question_number": 16,
+        "question_text": "List-I shows four planar structures made of uniform solid rods each of mass $m$ and length $l$. In the List-II the possible moment of inertia of these structures about an axis $OCO'$, which lies in the plane of the structures, are given.\nChoose the option that describes the correct match between the entries in List-I to those in List-II.\n\nList-I\n(P)\n(Q)\n(R)\n(S)\n\nList-II\n(1) $\\frac{5}{4}ml^2$\n(2) $\\frac{1}{6}ml^2$\n(3) $\\frac{1}{12}ml^2$\n(4) $\\frac{2}{3}ml^2$\n(5) $\\frac{1}{3}ml^2$",
+        "options": {
+            "A": "P\\rightarrow 5, Q\\rightarrow 1, R\\rightarrow 4, S\\rightarrow 2",
+            "B": "P\\rightarrow 1, Q\\rightarrow 3, R\\rightarrow 4, S\\rightarrow 2",
+            "C": "P\\rightarrow 5, Q\\rightarrow 3, R\\rightarrow 2, S\\rightarrow 1",
+            "D": "P\\rightarrow 5, Q\\rightarrow 4, R\\rightarrow 2, S\\rightarrow 1"
+        },
+        "page_number": 24,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 153,
+            "x_max": 916,
+            "y_max": 852
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": "images/16.png"
+    },
+    {
+        "question_number": 1,
+        "question_text": "An ideal gas (0.5 mol), initially at 2 bar pressure, is compressed at a constant temperature of 600 K in two steps: first, against a constant external pressure of P bar ($2 < P < 8$), and then against constant external pressure of 8 bar. At each step, the compression is stopped only when the pressure of the gas becomes equal to the external pressure. The total work done on the gas in these steps is W. Considering all possible values of P ($2 < P < 8$) and taking the gas constant as R (in $\\text{J K}^{-1} \\text{mol}^{-1}$), the minimum value of $|W|$ (in J) is",
+        "options": {
+            "A": "$207R$",
+            "B": "$600R$",
+            "C": "$630R$",
+            "D": "$900R$"
+        },
+        "page_number": 25,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 286,
+            "x_max": 916,
+            "y_max": 439
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 1,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 2,
+        "question_text": "For a reversible reaction $\\text{R} \\rightleftharpoons \\text{P}$, at constant temperature, both the forward and the backward reactions are first order elementary reactions with rate constants $k_f$ and $k_b$, respectively. At time zero, the concentration of R is $[\\text{R}]_0$ and the concentration of P is zero. At any given time, $[\\text{R}]$ and $[\\text{P}]$ are the concentrations of R and P, respectively. If $k_b = 4k_f$, the correct graphical representation of the reaction is",
+        "options": {
+            "A": "",
+            "B": "",
+            "C": "",
+            "D": ""
+        },
+        "page_number": 25,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 486,
+            "x_max": 916,
+            "y_max": 903
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 2,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/2.png"
+    },
+    {
+        "question_number": 3,
+        "question_text": "The correct order of dipole moments for the given species is",
+        "options": {
+            "A": "$\\text{BF}_3 = \\text{NH}_4^+ < \\text{NF}_3 < \\text{NH}_3$",
+            "B": "$\\text{BF}_3 < \\text{NH}_4^+ < \\text{NF}_3 < \\text{NH}_3$",
+            "C": "$\\text{NH}_4^+ < \\text{BF}_3 < \\text{NH}_3 < \\text{NF}_3$",
+            "D": "$\\text{BF}_3 < \\text{NH}_4^+ < \\text{NH}_3 < \\text{NF}_3$"
+        },
+        "page_number": 26,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 194
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 3,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 4,
+        "question_text": "Considering $\\text{LiBH}_4$ reduces an ester group to the corresponding alcohol and does not reduce a carboxylic acid group, the correct statement about the major products P, Q, R and S is",
+        "options": {
+            "A": "P & Q are identical, and R & S are diastereomers.",
+            "B": "P & Q are diastereomers, and R & S are identical.",
+            "C": "P & Q are diastereomers, and R & S are diastereomers.",
+            "D": "P & Q are identical, and R & S are identical."
+        },
+        "page_number": 26,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 242,
+            "x_max": 916,
+            "y_max": 574
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 4,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/4.png"
+    },
+    {
+        "question_number": 5,
+        "question_text": "The 2s and the 2p orbital energies of hydrogen atom are $E_{2s}(\\text{H})$ and $E_{2p}(\\text{H})$, respectively. The 2s and the 2p orbital energies of lithium atom are $E_{2s}(\\text{Li})$ and $E_{2p}(\\text{Li})$, respectively. The correct option(s) about the orbital energies is(are)",
+        "options": {
+            "A": "$E_{2s}(\\text{Li}) < E_{2p}(\\text{Li})$",
+            "B": "$E_{2s}(\\text{H}) = E_{2p}(\\text{H})$",
+            "C": "$E_{2p}(\\text{H}) < E_{2s}(\\text{Li})$",
+            "D": "$E_{2s}(\\text{H}) > E_{2s}(\\text{Li})$"
+        },
+        "page_number": 27,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 529,
+            "x_max": 916,
+            "y_max": 690
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 5,
+            "answer_type": "MCQ",
+            "correct_option": "ABD",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 6,
+        "question_text": "Correct statement(s) about the compounds X, Y and Z is(are)\n\n$$\\text{MnO}_2 + \\text{Conc. HCl} \\longrightarrow \\text{MnCl}_2 + \\underset{(\\text{greenish yellow gas})}{\\text{X}} + \\text{H}_2\\text{O}$$\n\n$$\\text{NH}_3 + \\underset{(\\text{excess})}{\\text{X}} \\longrightarrow \\text{Y} + \\text{HCl}$$\n\n$$\\text{X} + \\underset{(\\text{excess})}{\\text{F}_2} \\xrightarrow{573\\text{ K}} \\text{Z}$$",
+        "options": {
+            "A": "X is used for sterilizing drinking water.",
+            "B": "Y has a planar structure.",
+            "C": "Z is used in the enrichment of $^{235}\\text{U}$.",
+            "D": "Y is a stronger Lewis base than ammonia."
+        },
+        "page_number": 28,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 390
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 6,
+            "answer_type": "MCQ",
+            "correct_option": "AC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 7,
+        "question_text": "Reaction of $\\text{PtF}_6$ with oxygen ($\\text{O}_2$) gas results in the formation of an ionic compound, $\\text{X}^+\\text{Y}^-$. Correct statement(s) is(are)",
+        "options": {
+            "A": "The bond order of $\\text{X}^+$ is 1.5.",
+            "B": "Valence $d$-orbitals of the metal ion in $\\text{X}^+\\text{Y}^-$ has 5 electrons.",
+            "C": "$\\text{PtF}_6$ acts as an oxidant in this reaction.",
+            "D": "$\\text{PtF}_6$ acts as a fluorinating agent in this reaction."
+        },
+        "page_number": 28,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 420,
+            "x_max": 916,
+            "y_max": 565
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 7,
+            "answer_type": "MCQ",
+            "correct_option": "BC",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 8,
+        "question_text": "In the following reaction sequence, Q, R, S and T are the major products.\nThe correct statement(s) about Q, R, S and T is(are)",
+        "options": {
+            "A": "S on warming with ammoniacal $\\text{AgNO}_3$ results in the formation of silver mirror.",
+            "B": "Q on treatment with $\\text{Cl}_2(\\text{excess})/\\text{UV}$ gives gammaxane.",
+            "C": "T is a heterocyclic compound.",
+            "D": "R on acid catalyzed intramolecular cyclization followed by treatment with $\\text{Zn-Hg}/\\text{HCl}$ gives 9,10-dihydroxyanthracene."
+        },
+        "page_number": 29,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 460
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 8,
+            "answer_type": "MCQ",
+            "correct_option": "ABC",
+            "correct_answer": null
+        },
+        "image_path": "images/8.png"
+    },
+    {
+        "question_number": 9,
+        "question_text": "Two cylinders, both fitted with frictionless pistons, are filled with mixtures of He and Ar gases. In the first cylinder, the masses of He and Ar are $m_1$ and $m_2$, respectively. In the second cylinder, the masses of He and Ar are $m_2$ and $m_1$, respectively. The molar mass of Ar is 10 times the molar mass of He. The external pressure applied by the piston on the first cylinder needs to be 5 times that on the second cylinder so that the volume of the gas mixtures in both the cylinders are equal at the same temperature. Assuming He and Ar behave like ideal gases, the value of ($m_1/m_2$) is ____.",
+        "options": {},
+        "page_number": 30,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 300,
+            "x_max": 916,
+            "y_max": 423
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 9,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "9.80"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 10,
+        "question_text": "The total number of all possible isomers for the square planar complex with formula $\\text{K}[\\text{M}(\\text{NCS})(\\text{NO}_2)(\\text{gly})]$ is ____.\n($\\text{M} = \\text{metal ion}$ and $\\text{gly} = \\text{NH}_2\\text{CH}_2\\text{COO}^-$)",
+        "options": {},
+        "page_number": 30,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 447,
+            "x_max": 916,
+            "y_max": 539
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 10,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "8"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 11,
+        "question_text": "The sum of total number of carbonyl groups ( $>\\text{C}=\\text{O}$ ) present in the major products X and Y in the following reactions is ____.",
+        "options": {},
+        "page_number": 30,
+        "question_type": "NUMERICAL",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 563,
+            "x_max": 916,
+            "y_max": 766
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 11,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "4"
+        },
+        "image_path": "images/11.png"
+    },
+    {
+        "question_number": 12,
+        "question_text": "Treatment of buta-1,3-diyne with $\\text{NaNH}_2$ (2 equivalents), followed by reaction with excess of $\\textit{trans}\\text{-CH}_3\\text{-CH=CH-CH}_2\\text{-Br}$ gives X as the major product. The maximum number of carbon atoms that are collinear (in a straight line) in X is ____.",
+        "options": {},
+        "page_number": 30,
+        "question_type": "NUMERICAL",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 820,
+            "x_max": 916,
+            "y_max": 874
+        },
+        "extraction_status": "complete",
+        "options_found": false,
+        "needs_review": false,
+        "answer": {
+            "question_no": 12,
+            "answer_type": "NUMERICAL",
+            "correct_option": null,
+            "correct_answer": "6"
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 13,
+        "question_text": "List-I contains various physical/chemical processes, and List-II contains combinations of changes in enthalpy ($\\Delta H$) and entropy ($\\Delta S$). Match each entry in List-I to the appropriate entry in List-II, and choose the correct option.\n\nList-I\n(P) Physisorption\n(Q) $\\text{Diamond} \\longrightarrow \\text{Graphite}$\n(R) Denaturation of protein\n(S) $\\text{Propene} \\longrightarrow \\text{Cyclopropane}$\n\nList-II\n(1) $\\Delta H > 0$ and $\\Delta S > 0$\n(2) $\\Delta H < 0$ and $\\Delta S < 0$\n(3) $\\Delta H < 0$ and $\\Delta S = 0$\n(4) $\\Delta H > 0$ and $\\Delta S < 0$\n(5) $\\Delta H < 0$ and $\\Delta S > 0$",
+        "options": {
+            "A": "P \\rightarrow 2; Q \\rightarrow 3; R \\rightarrow 5; S \\rightarrow 4",
+            "B": "P \\rightarrow 4; Q \\rightarrow 3; R \\rightarrow 5; S \\rightarrow 1",
+            "C": "P \\rightarrow 2; Q \\rightarrow 5; R \\rightarrow 1; S \\rightarrow 4",
+            "D": "P \\rightarrow 2; Q \\rightarrow 5; R \\rightarrow 1; S \\rightarrow 3"
+        },
+        "page_number": 31,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 326,
+            "x_max": 916,
+            "y_max": 706
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 13,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 14,
+        "question_text": "Consider the following species:\n\n$$\\text{SOCl}_2, \\text{XeOF}_4, \\text{ClF}_3, \\text{ClF}_5, \\text{XeF}_5^+, \\text{SO}_3^{2-}, \\text{XeF}_3^+, \\text{SF}_4$$\n\nList-I contains different molecular shapes and List-II contains total number of species with the same molecular shapes from the given species. Match each entry in List-I with the appropriate entry in List-II and choose the correct option.\n\nList-I\n(P) See-saw\n(Q) T-Shaped\n(R) Trigonal Planar\n(S) Square Pyramidal\n\nList-II\n(1) one\n(2) two\n(3) three\n(4) four\n(5) zero",
+        "options": {
+            "A": "P \\rightarrow 1; Q \\rightarrow 2; R \\rightarrow 5; S \\rightarrow 3",
+            "B": "P \\rightarrow 5; Q \\rightarrow 4; R \\rightarrow 2; S \\rightarrow 3",
+            "C": "P \\rightarrow 3; Q \\rightarrow 2; R \\rightarrow 1; S \\rightarrow 4",
+            "D": "P \\rightarrow 1; Q \\rightarrow 3; R \\rightarrow 5; S \\rightarrow 4"
+        },
+        "page_number": 32,
+        "question_type": "MCQ",
+        "diagram_present": false,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 518
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 14,
+            "answer_type": "MCQ",
+            "correct_option": "A",
+            "correct_answer": null
+        },
+        "image_path": null
+    },
+    {
+        "question_number": 15,
+        "question_text": "The List-II contains products obtained from the reaction of compounds in List-I with $\\text{O}_3/\\text{Zn-H}_2\\text{O}$ followed by cyclization (via more stable enolate) in the presence of aqueous $\\text{NaOH}$. Match each entry in List-I with appropriate entry in List-II and choose the correct option.",
+        "options": {
+            "A": "P \\longrightarrow 2; Q \\longrightarrow 4; R \\longrightarrow 1; S \\longrightarrow 3",
+            "B": "P \\longrightarrow 3; Q \\longrightarrow 4; R \\longrightarrow 5; S \\longrightarrow 2",
+            "C": "P \\longrightarrow 2; Q \\longrightarrow 1; R \\longrightarrow 5; S \\longrightarrow 3",
+            "D": "P \\longrightarrow 3; Q \\longrightarrow 5; R \\longrightarrow 4; S \\longrightarrow 2"
+        },
+        "page_number": 33,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 907
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 15,
+            "answer_type": "MCQ",
+            "correct_option": "C",
+            "correct_answer": null
+        },
+        "image_path": "images/15.png"
+    },
+    {
+        "question_number": 16,
+        "question_text": "Match the major products obtained in the reactions given in List-I with the corresponding structures in List-II and choose the correct option.",
+        "options": {
+            "A": "P \\rightarrow 2; Q \\longrightarrow 1; R \\rightarrow 5; S \\rightarrow 4",
+            "B": "P \\rightarrow 1; Q \\longrightarrow 2; R \\rightarrow 4; S \\rightarrow 5",
+            "C": "P \\rightarrow 1; Q \\longrightarrow 2; R \\rightarrow 3; S \\rightarrow 4",
+            "D": "P \\rightarrow 2; Q \\longrightarrow 1; R \\rightarrow 3; S \\rightarrow 5"
+        },
+        "page_number": 34,
+        "question_type": "MCQ",
+        "diagram_present": true,
+        "bounding_box": {
+            "x_min": 104,
+            "y_min": 62,
+            "x_max": 916,
+            "y_max": 799
+        },
+        "extraction_status": "complete",
+        "options_found": true,
+        "needs_review": false,
+        "answer": {
+            "question_no": 16,
+            "answer_type": "MCQ",
+            "correct_option": "B",
+            "correct_answer": null
+        },
+        "image_path": "images/16.png"
+    }
+]

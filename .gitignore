@@ -1,0 +1,29 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# API keys
+.env
+.env.*
+
+# Original project
+MathOCR/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded and generated PDFs
+*.pdf
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+
+#personal files
+test_question.png
+images/
